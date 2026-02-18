@@ -1,6 +1,6 @@
 # idea1
 
-Oh good — this is actually one of the **highest ROI tools** you can learn right now.
+
 
 GitHub Actions is basically:
 
@@ -41,11 +41,7 @@ Once you realize that → you stop thinking “build tool” and start thinking:
 
 # 1) Kernel / OS-dev superpower (you specifically should do this)
 
-Right now your OS dev loop is:
 
-build → qemu → crash → read panic
-
-You can offload this.
 
 ### Auto-boot your kernel in QEMU on every push
 
@@ -137,9 +133,7 @@ So every time you update code → diagrams update.
 
 Your blog becomes synced with your code.
 
-This is VERY close to how the Rust book itself is maintained.
 
----
 
 # 4) Learning accountability bot (this fits your gym bot brain)
 
