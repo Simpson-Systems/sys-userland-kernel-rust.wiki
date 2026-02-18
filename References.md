@@ -3,10 +3,10 @@
 
 
 fn main() {
-let s = String::from("Hello world");
-let s_ref = &s;
-drop(s);
-println!("{}", s_ref);
+  let s = String::from("Hello world");
+  let s_ref = &s;
+  drop(s);
+  println!("{}", s_ref);
 }
 
 
